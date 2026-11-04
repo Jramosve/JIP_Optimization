@@ -1,0 +1,6 @@
+id,name,port,role,source,status,notes
+guayaquil,Guayaquil (continente),Guayaquil,origen,Conocimiento general,verificado,Nodo de origen de la carga. Terminal concreta pendiente de alternativas.
+santa_cruz,Santa Cruz,Puerto Ayora,destino,Conocimiento general,verificado,
+san_cristobal,San Cristóbal,Puerto Baquerizo Moreno,destino,Conocimiento general,verificado,
+isabela,Isabela,Puerto Villamil,destino,Conocimiento general,verificado,
+floreana,Floreana,Puerto Velasco Ibarra,destino,Conocimiento general,verificado,

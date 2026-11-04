@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gls"
+version = "0.1.0"
+description = "Modelo logístico del sistema de abastecimiento de Galápagos (APP) — ALG–D&O"
+requires-python = ">=3.11"
+dependencies = ["pydantic>=2", "pyyaml>=6", "numpy>=1.26", "pandas>=2"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+sim = ["simpy>=4"]
+app = ["streamlit>=1.50", "plotly>=5.24"]
+
+[project.scripts]
+gls-check = "gls.checks.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

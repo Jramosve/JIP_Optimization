@@ -1,0 +1,24 @@
+# Escenario base — registro base sin overrides.
+name: base
+description: Registro base con datos de partida de la propuesta ALG–D&O. Sin configuración de red elegida.
+registry: data/inputs/input_registry.csv   # relativo a la raíz del proyecto
+
+horizon:
+  base_year: 2025
+  end_year: null        # PENDIENTE: debe cubrir el plazo de la concesión (spec §8)
+
+simulation:
+  n_sims: 1000
+  seed: 20261104
+
+policy_regime: actual   # régimen de techo de visitantes; catálogo de regímenes pendiente
+
+percentiles:            # validados contra gov.pct.* del registro
+  base_case: 50
+  lenders: 10
+  capacity: 90
+
+network:
+  configuration: null   # A | B | C | D — se elige en el paso 3
+
+overrides: {}           # {id_del_registro: valor}
